@@ -12,5 +12,3 @@ Aroma: The aroma of the cocktail should be appealing and entice the drinker. (0-
 Taste: A cocktail should be pleasing. Is this one just palatable, taste refreshing or is it truly delicious? (0-20)
 
 Delivery: Interaction between bartender and customer is fundamental to good service and so judges should reward efficient, stylish and hygienic preparation as well as a confident and entertaining delivery with commentary that demonstrates knowledge. (0-10)
-
-Overall Impression of the Cocktail: Overall Impression of the Cocktail will be used ONLY in the case of a tie. These points will not be counted only until such a time that there is a tie. (0-5)
